@@ -1,0 +1,16 @@
+{
+    "questions": [
+        {
+            "message": "Please clarify your hiring request.",
+            "questions": [
+                "Could you specify the type of Engineer? For example, Software Engineer or Data Analyst."
+            ],
+            "current_role": "Engineer",
+            "current_location": "Texas"
+        }
+    ],
+    "answers": {
+        "role": "Software engineer",
+        "location": "Texas"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "summary": "Based on a sample of 44 postings in Bangalore, the demand for Data Analysts is distributed across 44 unique companies with no single dominant employer. Comparable salary information is unavailable due to missing currency and pay period data in the sample.",
+    "insights": [
+        {
+            "finding": "SQL is the most frequently requested technical skill",
+            "confidence": "High",
+            "postings_count": 12,
+            "explanation": "SQL appears in 12 out of 44 total postings, making it the top skill requirement in the dataset."
+        },
+        {
+            "finding": "Python is a key programming requirement",
+            "confidence": "High",
+            "postings_count": 7,
+            "explanation": "Python is requested in 7 out of 44 total postings, representing the second most common skill."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "Data Analyst",
+        "salary_min": null,
+        "salary_max": null,
+        "currency": "INR",
+        "top_skills": [
+            "sql",
+            "python",
+            "excel",
+            "communication",
+            "power bi",
+            "data visualization",
+            "spark",
+            "data analysis",
+            "pandas",
+            "numpy"
+        ]
+    },
+    "hiring_outlook": {
+        "outlook": "Competitive",
+        "reason": "The sample shows 44 postings across 44 unique companies, indicating fragmented demand and a wide distribution of employers seeking talent without dominant volume from any single organization."
+    },
+    "run_notes": [
+        "Hiring request validated.",
+        "Search plan generated.",
+        "Gemini search agent executed attempt 1.",
+        "Collected 44 postings from the latest tool execution.",
+        "Total unique postings: 44.",
+        "Analysed 44 unique job postings.",
+        "Demand analysis completed.",
+        "Compensation analysis completed.",
+        "Skills analysis completed.",
+        "Pydantic-validated market brief generated.",
+        "Markdown report generated."
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "role": "Software engineer",
+    "location": "Texas",
+    "summary": "Analysis based on a sample of 48 job postings across 18 unique companies in Texas shows that comparable salary information is unavailable in the dataset. SpaceX leads hiring with 7 postings.",
+    "insights": [
+        {
+            "finding": "Machine learning is the most frequently requested skill in the sample",
+            "confidence": "High",
+            "postings_count": 6,
+            "explanation": "Machine learning appears in 6 out of the 48 analyzed postings, making it the top technical skill."
+        }
+    ],
+    "recommendations": {
+        "suggested_job_title": "Software engineer",
+        "salary_min": null,
+        "salary_max": null,
+        "currency": "USD",
+        "top_skills": [
+            "machine learning",
+            "communication",
+            "aws"
+        ]
+    },
+    "hiring_outlook": {
+        "outlook": "Competitive",
+        "reason": "Demand is distributed across 18 unique companies led by SpaceX, and specific skill requirements such as machine learning are highlighted in the sample data."
+    },
+    "run_notes": [
+        "Hiring request validated.",
+        "User clarification received.",
+        "Hiring request validated.",
+        "Search plan generated.",
+        "Gemini search agent executed attempt 1.",
+        "Collected 48 postings from the latest tool execution.",
+        "Total unique postings: 48.",
+        "Analysed 48 unique job postings.",
+        "Demand analysis completed.",
+        "Compensation analysis completed.",
+        "Skills analysis completed.",
+        "Pydantic-validated market brief generated.",
+        "Markdown report generated."
+    ]
+}
